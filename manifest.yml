@@ -1,0 +1,33 @@
+modules:
+  jira:projectPage:
+    - key: jira-project-assistant-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Project Assistant
+      layout: basic
+  function:
+    - key: resolver
+      handler: resolver.handler
+
+resources:
+  - key: main
+    path: static/app/build
+
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/3ff68365-0488-412f-ae73-fa3667254036
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:project:jira
+    - read:priority:jira
+    - read:issue:jira
+    - write:issue:jira
+  content:
+    styles:
+      - unsafe-inline

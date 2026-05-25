@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/store.ts","./src/types.ts","./src/vite-env.d.ts","./src/components/appheader.tsx","./src/components/issuedialogs.tsx","./src/components/issuestable.tsx","./src/components/projectstatspanel.tsx","./src/components/statcard.tsx","./src/components/teampanel.tsx","./src/components/issuestyles.ts"],"version":"5.9.3"}

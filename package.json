@@ -1,0 +1,28 @@
+{
+  "name": "jira-project-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Atlassian Forge Jira Project Assistant test assignment",
+  "scripts": {
+    "build": "npm run build:resolver && npm run build:ui",
+    "build:resolver": "tsc -p tsconfig.json --noEmit",
+    "build:ui": "npm --prefix static/app run build",
+    "lint": "npm run lint:resolver && npm --prefix static/app run lint",
+    "lint:resolver": "tsc -p tsconfig.json --noEmit",
+    "install:all": "npm install && npm --prefix static/app install",
+    "forge:deploy": "forge deploy",
+    "forge:install": "forge install",
+    "forge:tunnel": "forge tunnel"
+  },
+  "dependencies": {
+    "@forge/api": "^3.8.1",
+    "@forge/resolver": "^1.6.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

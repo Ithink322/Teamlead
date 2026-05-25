@@ -1,0 +1,24 @@
+services:
+  forge-app:
+    build: .
+    working_dir: /app
+    command: npm run build
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/static/app/node_modules
+    environment:
+      NODE_ENV: development
+
+  ui-dev:
+    build: .
+    working_dir: /app/static/app
+    command: npm run dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/static/app/node_modules
+    environment:
+      NODE_ENV: development
